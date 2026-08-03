@@ -17,7 +17,6 @@
 - **Software engineer** — backend by trade (Go · Node.js), frontend by curiosity (React · Next.js · Tauri)
 - Daily-driving **Arch Linux** — I live in the terminal and I'm not afraid of `makepkg`
 - Motto: **"Try everything"** — new language, new framework, new tool? Sign me up
-- Currently building **ta-assistant** — a local-first desktop app that helps university TAs track students, grades, and attendance, fully offline
 - Comfortable across the whole stack: REST APIs, real-time systems (WebSocket / SSE), desktop apps, and databases
 - Bilingual interfaces are a thing I care about — I've built AR/EN apps with full RTL support
 
