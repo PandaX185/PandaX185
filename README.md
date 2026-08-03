@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdullah-elkamshishy-967635211/">LinkedIn</a> ·
-  <a href="https://www.youtube.com/c/pandax_185">YouTube</a> ·
+  <a href="https://www.youtube.com/@pandax_185">YouTube</a> ·
   <a href="https://instagram.com/mouss3abbb">Instagram</a> ·
   <a href="https://codeforces.com/profile/pandax">Codeforces</a> ·
   <a href="https://www.hackerrank.com/mouss3abbb">HackerRank</a> ·
