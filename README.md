@@ -3,10 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdullah-elkamshishy-967635211/">LinkedIn</a> ·
-  <a href="https://www.youtube.com/@pandax_185">YouTube</a> ·
-  <a href="https://instagram.com/mouss3abbb">Instagram</a> ·
   <a href="https://codeforces.com/profile/pandax">Codeforces</a> ·
-  <a href="https://www.hackerrank.com/mouss3abbb">HackerRank</a> ·
   <a href="https://discord.gg/636240359508279342">Discord</a>
 </p>
 
@@ -20,17 +17,6 @@
 - Comfortable across the whole stack: REST APIs, real-time systems (WebSocket / SSE), desktop apps, and databases
 - Bilingual interfaces are a thing I care about — I've built AR/EN apps with full RTL support
 
-## Featured Projects
-
-| Project | Stack | What it does |
-|---|---|---|
-| [**ta-assistant**](https://github.com/PandaX185/ta-assistant) | Tauri 2 · React 19 · SQLite | Local-first desktop app for university TAs — students, grades, attendance, offline |
-| [**taqadam-api**](https://github.com/PandaX185/taqadam-api) | Go · PostgreSQL · R2 | Backend for a kids' learning platform — REST API, Prometheus metrics, R2 storage |
-| [**gaming-leaderboard**](https://github.com/PandaX185/gaming-leaderboard) | Go · MongoDB · Redis | Real-time gaming leaderboard with WebSocket score updates |
-| [**health-checker**](https://github.com/PandaX185/health-checker) | Go · Redis Streams | Distributed health monitoring — async checks, WebSocket UP/DOWN broadcasts |
-| [**rdb**](https://github.com/PandaX185/rdb) | C++ · epoll · RESP | A Redis-like in-memory data store built from scratch in C++ |
-| [**pass-man**](https://github.com/PandaX185/pass-man) | Go · AES · BoltDB | CLI password manager — encrypted local storage, clipboard integration |
-
 ## Tech Stack
 
 **Languages** — Go · TypeScript · JavaScript · C++ · Python · SQL
@@ -43,7 +29,7 @@
 
 **Databases** — PostgreSQL · MongoDB · Redis · SQLite
 
-**DevOps & Tools** — Docker · Linux · Git · GitHub Actions · Prometheus · Bash
+**Tools** — Docker · Linux · Git · GitHub Actions · Prometheus · Bash
 
 ## GitHub Stats
 
