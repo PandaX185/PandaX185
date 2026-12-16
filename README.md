@@ -21,14 +21,12 @@ I care about clean architecture, real-time and multi-tenant systems, local-first
 
 ## Selected full-stack work
 
-| Product | What it does | Stack |
-|:--|:--|:--|
-| **Taqadam** | Bilingual kids' growth platform — parents track achievements, XP, levels, badges, and social interactions | Go (hexagonal) · Next.js · React 19 · PostgreSQL · Redis · Prometheus |
-| **Lahza** | Multi-clinic appointments platform with schema-per-clinic isolation, global accounts, and real-time notifications | Go · Next.js · PostgreSQL · NATS · JWT |
-| **ACMS** | Academy course management — courses, lectures, instructor availability, and rescheduling | NestJS · Drizzle ORM · Next.js · TanStack Query · shadcn/ui |
-| **SMS** | School management suite with admin, student, and instructor portals | NestJS · Prisma · React · PostgreSQL |
-
-<p><sub>These are private product repositories — happy to walk through the architecture or share access on request.</sub></p>
+| Product | What it does | Stack | Code |
+|:--|:--|:--|:--|
+| **Taqadam** | Bilingual kids' growth platform — parents record achievements, children earn XP, levels, and badges, and the feed adds likes and comments | Go (hexagonal) · Next.js · React 19 · PostgreSQL · Redis · NATS · Prometheus | [API](https://github.com/PandaX185/taqadam-api) · [Web](https://github.com/PandaX185/taqadam-platform) |
+| **Lahza** | Multi-clinic appointments platform with schema-per-clinic isolation, global accounts, conflict-free booking, and async notifications | Go · Next.js · PostgreSQL · NATS · Redis · JWT | [API](https://github.com/PandaX185/lahza) · [Web](https://github.com/PandaX185/lahza-web) |
+| **ACMS** | Academy course management — subjects, course offerings, lectures, instructor availability, conflict detection, and reschedule approvals | NestJS · Drizzle ORM · Next.js · TanStack Query · shadcn/ui · PostgreSQL | [API](https://github.com/PandaX185/acms-backend) · [Portal](https://github.com/PandaX185/acms-frontend) · [Live](https://acms-frontend-two.vercel.app) |
+| **SMS** | School management suite with admin, student, and instructor portals | NestJS · Prisma · React · PostgreSQL | Private |
 
 ## Open source
 
