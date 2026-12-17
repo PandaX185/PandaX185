@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" fill="none">
+  <defs>
+    <linearGradient id="loadBg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050914"/>
+      <stop offset="0.5" stop-color="#0A1022"/>
+      <stop offset="1" stop-color="#090B1A"/>
+    </linearGradient>
+    <linearGradient id="loadTop" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="loadCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#22D3EE" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="loadPink" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#F472B6" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="loadGrid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" stroke="#93C5FD" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="loadClip">
+      <rect x="8" y="8" width="1184" height="204" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="204" rx="28" fill="url(#loadBg)"/>
+  <g clip-path="url(#loadClip)">
+    <rect x="8" y="8" width="1184" height="204" fill="url(#loadGrid)"/>
+    <circle cx="80" cy="190" r="140" fill="url(#loadCyan)"/>
+    <circle cx="1120" cy="30" r="150" fill="url(#loadPink)"/>
+    <rect x="390" y="8" width="420" height="2" fill="url(#loadTop)"/>
+
+    <text x="48" y="44" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" letter-spacing="2.2" fill="#7DD3FC">LOAD TESTS // IN-REPO SCRIPTS</text>
+    <text x="1152" y="44" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.8" fill="#94A3B8">SCENARIOS · NOT PRODUCTION SLA</text>
+
+    <!-- Taqadam -->
+    <g>
+      <rect x="48" y="62" width="352" height="130" rx="18" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <text x="70" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.5" fill="#38BDF8">TAQADAM API</text>
+      <text x="70" y="124" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">1,200</text>
+      <text x="70" y="145" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="0.6" fill="#94A3B8">K6 VUs · 1H</text>
+      <text x="182" y="124" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">5,000</text>
+      <text x="182" y="145" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="0.6" fill="#94A3B8">REQ/S STRESS</text>
+      <text x="294" y="124" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">10</text>
+      <text x="294" y="145" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="0.6" fill="#94A3B8">NATS WORKERS</text>
+      <rect x="70" y="168" width="308" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.07"/>
+      <rect x="70" y="168" width="80" height="4" rx="2" fill="#38BDF8">
+        <animate attributeName="x" values="70;298;70" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Gaming Leaderboard -->
+    <g>
+      <rect x="424" y="62" width="352" height="130" rx="18" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <text x="446" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.5" fill="#F472B6">GAMING LEADERBOARD</text>
+      <text x="446" y="124" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">15k</text>
+      <text x="446" y="145" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="0.6" fill="#94A3B8">REQ/S READS</text>
+      <text x="558" y="124" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">7k</text>
+      <text x="558" y="145" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="0.6" fill="#94A3B8">REQ/S WRITES</text>
+      <text x="670" y="124" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">1,000</text>
+      <text x="670" y="145" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="0.6" fill="#94A3B8">ROWS / 100MS</text>
+      <rect x="446" y="168" width="308" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.07"/>
+      <rect x="446" y="168" width="80" height="4" rx="2" fill="#F472B6">
+        <animate attributeName="x" values="446;674;446" dur="4.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="4.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Health Checker -->
+    <g>
+      <rect x="800" y="62" width="352" height="130" rx="18" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <text x="822" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.5" fill="#34D399">HEALTH CHECKER</text>
+      <text x="822" y="124" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">1,000</text>
+      <text x="822" y="145" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="0.6" fill="#94A3B8">SERVICES DEFAULT</text>
+      <text x="934" y="124" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">20</text>
+      <text x="934" y="145" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="0.6" fill="#94A3B8">WORKERS DEFAULT</text>
+      <text x="1046" y="124" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">5s</text>
+      <text x="1046" y="145" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="0.6" fill="#94A3B8">PROBE TIMEOUT</text>
+      <rect x="822" y="168" width="308" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.07"/>
+      <rect x="822" y="168" width="80" height="4" rx="2" fill="#34D399">
+        <animate attributeName="x" values="822;1050;822" dur="3.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="3.7s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>

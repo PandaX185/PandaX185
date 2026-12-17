@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" fill="none">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7DD3FC" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11.5" width="1200" height="1" fill="url(#base)"/>
+  <rect x="-180" y="10" width="180" height="4" rx="2" fill="url(#pulse)">
+    <animate attributeName="x" values="-180;1200" dur="6.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.86;1" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-90" y="9" width="90" height="6" rx="3" fill="url(#pulse)" opacity="0.35">
+    <animate attributeName="x" values="-90;1270" dur="6.5s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.12;0.86;1" dur="6.5s" begin="0.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>

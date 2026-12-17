@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" fill="none">
+  <defs>
+    <linearGradient id="sysBg" x1="0" y1="0" x2="1200" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050914"/>
+      <stop offset="0.5" stop-color="#0A1022"/>
+      <stop offset="1" stop-color="#090B1A"/>
+    </linearGradient>
+    <linearGradient id="sysTop" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sysCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#22D3EE" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sysViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#818CF8" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sysPink" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#F472B6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sysGrid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" stroke="#93C5FD" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="sysClip">
+      <rect x="8" y="8" width="1184" height="424" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="424" rx="28" fill="url(#sysBg)"/>
+  <g clip-path="url(#sysClip)">
+    <rect x="8" y="8" width="1184" height="424" fill="url(#sysGrid)"/>
+    <circle cx="80" cy="360" r="170" fill="url(#sysCyan)"/>
+    <circle cx="620" cy="30" r="160" fill="url(#sysViolet)"/>
+    <circle cx="1120" cy="360" r="170" fill="url(#sysPink)"/>
+    <rect x="380" y="8" width="440" height="2" fill="url(#sysTop)"/>
+
+    <!-- card 1: Taqadam -->
+    <g>
+      <rect x="48" y="40" width="352" height="336" rx="22" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <rect x="72" y="40" width="64" height="3" rx="1.5" fill="#38BDF8">
+        <animate attributeName="x" values="72;300;72" dur="5.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="5.2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="72" y="102" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="800" letter-spacing="0.4" fill="#F8FAFC">Taqadam</text>
+      <text x="72" y="130" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#94A3B8">Kids' growth platform — XP, badges,</text>
+      <text x="72" y="148" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#94A3B8">levels, and a social feed.</text>
+
+      <rect x="72" y="166" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="86" y="198" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">43</text>
+      <text x="86" y="220" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">API ROUTES</text>
+
+      <rect x="230" y="166" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="244" y="198" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">13</text>
+      <text x="244" y="220" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">TABLES</text>
+
+      <rect x="72" y="250" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="86" y="282" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">374</text>
+      <text x="86" y="304" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">GO TESTS</text>
+
+      <rect x="230" y="250" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="244" y="282" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#38BDF8">1.2k</text>
+      <text x="244" y="304" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">K6 VUs</text>
+
+      <text x="72" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="0.3" fill="#7DD3FC">Go · Next.js · PostgreSQL · NATS</text>
+    </g>
+
+    <!-- card 2: Lahza -->
+    <g>
+      <rect x="424" y="40" width="352" height="336" rx="22" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <rect x="448" y="40" width="64" height="3" rx="1.5" fill="#818CF8">
+        <animate attributeName="x" values="448;676;448" dur="4.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="4.6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="448" y="102" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="800" letter-spacing="0.4" fill="#F8FAFC">Lahza</text>
+      <text x="448" y="130" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#94A3B8">Multi-clinic booking — schema</text>
+      <text x="448" y="148" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#94A3B8">isolation and conflict-free slots.</text>
+
+      <rect x="448" y="166" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="462" y="198" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">29</text>
+      <text x="462" y="220" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">ROUTES</text>
+
+      <rect x="606" y="166" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="620" y="198" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">14</text>
+      <text x="620" y="220" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">TABLES</text>
+
+      <rect x="448" y="250" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="462" y="282" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">28</text>
+      <text x="462" y="304" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">TESTS</text>
+
+      <rect x="606" y="250" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="620" y="282" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#818CF8">9</text>
+      <text x="620" y="304" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">CLINIC SCHEMAS</text>
+
+      <text x="448" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="0.3" fill="#A5B4FC">Go · Next.js · PostgreSQL · NATS</text>
+    </g>
+
+    <!-- card 3: ACMS -->
+    <g>
+      <rect x="800" y="40" width="352" height="336" rx="22" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <rect x="824" y="40" width="64" height="3" rx="1.5" fill="#F472B6">
+        <animate attributeName="x" values="824;1052;824" dur="5.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="5.8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="824" y="102" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="800" letter-spacing="0.4" fill="#F8FAFC">ACMS</text>
+      <text x="824" y="130" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#94A3B8">Academy course management —</text>
+      <text x="824" y="148" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#94A3B8">lectures, conflicts, approvals.</text>
+
+      <rect x="824" y="166" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="838" y="198" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">50</text>
+      <text x="838" y="220" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">HANDLERS</text>
+
+      <rect x="982" y="166" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="996" y="198" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">9</text>
+      <text x="996" y="220" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">MODULES</text>
+
+      <rect x="824" y="250" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="838" y="282" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">8</text>
+      <text x="838" y="304" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">TABLES</text>
+
+      <rect x="982" y="250" width="146" height="70" rx="13" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <circle cx="1006" cy="276" r="4" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1018" y="282" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="800" fill="#6EE7B7">LIVE</text>
+      <text x="996" y="304" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">PORTAL</text>
+
+      <text x="824" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="0.3" fill="#F9A8D4">NestJS · Drizzle · Next.js · PostgreSQL</text>
+    </g>
+
+    <text x="600" y="410" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.2" fill="#64748B">ALSO BUILDING · SMS — SCHOOL MANAGEMENT SUITE · PRIVATE</text>
+  </g>
+</svg>

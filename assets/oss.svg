@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" fill="none">
+  <defs>
+    <linearGradient id="ossBg" x1="0" y1="0" x2="1200" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050914"/>
+      <stop offset="0.5" stop-color="#0A1022"/>
+      <stop offset="1" stop-color="#090B1A"/>
+    </linearGradient>
+    <linearGradient id="ossTop" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ossCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#22D3EE" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ossViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ossPink" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#F472B6" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ossGrid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" stroke="#93C5FD" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="ossClip">
+      <rect x="8" y="8" width="1184" height="394" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="394" rx="28" fill="url(#ossBg)"/>
+  <g clip-path="url(#ossClip)">
+    <rect x="8" y="8" width="1184" height="394" fill="url(#ossGrid)"/>
+    <circle cx="70" cy="340" r="150" fill="url(#ossCyan)"/>
+    <circle cx="620" cy="20" r="150" fill="url(#ossViolet)"/>
+    <circle cx="1130" cy="360" r="160" fill="url(#ossPink)"/>
+    <rect x="380" y="8" width="440" height="2" fill="url(#ossTop)"/>
+
+    <!-- xLa -->
+    <g>
+      <rect x="48" y="36" width="352" height="160" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <rect x="68" y="36" width="56" height="3" rx="1.5" fill="#38BDF8">
+        <animate attributeName="x" values="68;276;68" dur="4.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="4.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="68" y="70" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="800" fill="#F8FAFC">xLa</text>
+      <text x="68" y="94" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">Desktop + Android assistant</text>
+      <text x="68" y="110" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">dashboard · backup · updates</text>
+      <rect x="68" y="134" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="116" y="153" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">251 tests</text>
+      <rect x="172" y="134" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="220" y="153" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">349 strings</text>
+      <rect x="276" y="134" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="324" y="153" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">Tauri 2</text>
+    </g>
+
+    <!-- Lexicon -->
+    <g>
+      <rect x="424" y="36" width="352" height="160" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <rect x="444" y="36" width="56" height="3" rx="1.5" fill="#818CF8">
+        <animate attributeName="x" values="444;652;444" dur="5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="444" y="70" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="800" fill="#F8FAFC">Lexicon</text>
+      <text x="444" y="94" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">Offline dictionary and</text>
+      <text x="444" y="110" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">translation engine</text>
+      <rect x="444" y="134" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="492" y="153" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">233 tests</text>
+      <rect x="548" y="134" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="596" y="153" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">6 directions</text>
+      <rect x="652" y="134" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="700" y="153" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">v0.3.0</text>
+    </g>
+
+    <!-- Gaming Leaderboard -->
+    <g>
+      <rect x="800" y="36" width="352" height="160" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <rect x="820" y="36" width="56" height="3" rx="1.5" fill="#F472B6">
+        <animate attributeName="x" values="820;1028;820" dur="4.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="4.7s" repeatCount="indefinite"/>
+      </rect>
+      <text x="820" y="70" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="800" fill="#F8FAFC">Gaming Leaderboard</text>
+      <text x="820" y="94" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">Leaderboard API with</text>
+      <text x="820" y="110" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">WebSocket and Redis Streams</text>
+      <rect x="820" y="134" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="868" y="153" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">15k reads</text>
+      <rect x="924" y="134" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="972" y="153" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">7k writes</text>
+      <rect x="1028" y="134" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="1076" y="153" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">Redis Streams</text>
+    </g>
+
+    <!-- Health Checker -->
+    <g>
+      <rect x="48" y="218" width="352" height="160" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <rect x="68" y="218" width="56" height="3" rx="1.5" fill="#34D399">
+        <animate attributeName="x" values="68;276;68" dur="5.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="5.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="68" y="252" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="800" fill="#F8FAFC">Health Checker</text>
+      <text x="68" y="276" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">Service health monitoring</text>
+      <text x="68" y="292" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">probes · latency history</text>
+      <rect x="68" y="316" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="116" y="335" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">92 tests</text>
+      <rect x="172" y="316" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="220" y="335" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">6 routes</text>
+      <rect x="276" y="316" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="324" y="335" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">Swagger</text>
+    </g>
+
+    <!-- pass-man -->
+    <g>
+      <rect x="424" y="218" width="352" height="160" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <rect x="444" y="218" width="56" height="3" rx="1.5" fill="#FBBF24">
+        <animate attributeName="x" values="444;652;444" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="444" y="252" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="800" fill="#F8FAFC">pass-man</text>
+      <text x="444" y="276" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">Encrypted password manager</text>
+      <text x="444" y="292" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">Go · BoltDB · clipboard</text>
+      <rect x="444" y="316" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="492" y="335" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">AES</text>
+      <rect x="548" y="316" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="596" y="335" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">BoltDB</text>
+      <rect x="652" y="316" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="700" y="335" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">JSON export</text>
+    </g>
+
+    <!-- rdb -->
+    <g>
+      <rect x="800" y="218" width="352" height="160" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <rect x="820" y="218" width="56" height="3" rx="1.5" fill="#67E8F9">
+        <animate attributeName="x" values="820;1028;820" dur="4.9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="4.9s" repeatCount="indefinite"/>
+      </rect>
+      <text x="820" y="252" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="800" fill="#F8FAFC">rdb</text>
+      <text x="820" y="276" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">Redis-like in-memory store</text>
+      <text x="820" y="292" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#94A3B8">C++17 · epoll · RESP</text>
+      <rect x="820" y="316" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="868" y="335" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">14 commands</text>
+      <rect x="924" y="316" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="972" y="335" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">RESP</text>
+      <rect x="1028" y="316" width="96" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="1076" y="335" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#C9D1D9">Docker</text>
+    </g>
+  </g>
+</svg>
