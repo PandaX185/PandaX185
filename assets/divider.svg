@@ -1,23 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" fill="none">
-  <defs>
-    <linearGradient id="base" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.32"/>
-      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#7DD3FC" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect x="0" y="11.5" width="1200" height="1" fill="url(#base)"/>
-  <rect x="-180" y="10" width="180" height="4" rx="2" fill="url(#pulse)">
-    <animate attributeName="x" values="-180;1200" dur="6.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.86;1" dur="6.5s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="-90" y="9" width="90" height="6" rx="3" fill="url(#pulse)" opacity="0.35">
-    <animate attributeName="x" values="-90;1270" dur="6.5s" begin="0.8s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.12;0.86;1" dur="6.5s" begin="0.8s" repeatCount="indefinite"/>
-  </rect>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="decorative divider">
+
+<defs>
+  <linearGradient id="dLine" x1="0" y1="18" x2="1200" y2="18" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#5EEAD4" stop-opacity="0"/><stop offset=".2" stop-color="#5EEAD4" stop-opacity=".45"/><stop offset=".5" stop-color="#38BDF8" stop-opacity=".55"/><stop offset=".8" stop-color="#B594FF" stop-opacity=".45"/><stop offset="1" stop-color="#B594FF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="dPulse" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#5EEAD4" stop-opacity="0"/><stop offset=".6" stop-color="#C9FBF0" stop-opacity=".95"/><stop offset="1" stop-color="#B594FF" stop-opacity=".9"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="17.5" width="1200" height="1" fill="url(#dLine)"/>
+<rect x="100" y="15" width="6" height="6" rx="1" fill="#1F5A52" opacity=".9"/><rect x="230" y="15" width="6" height="6" rx="1" fill="#1F5A52" opacity=".9"/><rect x="360" y="15" width="6" height="6" rx="1" fill="#1F5A52" opacity=".9"/><rect x="470" y="15" width="6" height="6" rx="1" fill="#1F5A52" opacity=".9"/><rect x="720" y="15" width="6" height="6" rx="1" fill="#1F5A52" opacity=".9"/><rect x="830" y="15" width="6" height="6" rx="1" fill="#1F5A52" opacity=".9"/><rect x="960" y="15" width="6" height="6" rx="1" fill="#1F5A52" opacity=".9"/><rect x="1090" y="15" width="6" height="6" rx="1" fill="#1F5A52" opacity=".9"/>
+<rect x="-180" y="16" width="180" height="4" rx="2" fill="url(#dPulse)"><animate attributeName="x" values="-180;1200" dur="6.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="6.2s" repeatCount="indefinite"/></rect>
+<g fill="#5EEAD4"><rect x="596" y="14" width="8" height="8" rx="1.5" transform="rotate(45 600 18)"/></g>
+<rect x="594" y="12" width="12" height="12" rx="2" fill="none" stroke="#5EEAD4" stroke-width="1" opacity=".5" transform="rotate(45 600 18)"><animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" repeatCount="indefinite"/></rect>
+<circle cx="48" cy="18" r="2" fill="#2C6B62"/><circle cx="1152" cy="18" r="2" fill="#2C6B62"/>
 </svg>
